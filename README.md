@@ -23,6 +23,18 @@ Most "my VPS feels slow" tickets get a template answer because the ticket has no
 
 Third run fastest means no throttle. The signature of a throttled disk is the last run falling below 85% of the first - that ratio is the number to put in a ticket.
 
+## Guides worth reading
+
+The blog at [rackfjell.com/blog](https://rackfjell.com/blog/) covers hosting, privacy and operations. A few starting points:
+
+- [How to tell if your VPS is being throttled](https://rackfjell.com/blog/how-to-tell-if-your-vps-is-throttled/)
+- [How to check if a VPS is oversold (with actual numbers)](https://rackfjell.com/blog/how-to-check-if-a-vps-is-oversold/)
+- [Crypto payment fees for hosting: BTC vs LTC vs XMR vs USDT](https://rackfjell.com/blog/crypto-payment-fees-for-hosting/)
+- [What no-KYC hosting actually means](https://rackfjell.com/blog/what-no-kyc-hosting-actually-means/)
+- [How to verify a crypto wallet address before you send](https://rackfjell.com/blog/verify-a-crypto-wallet-address/)
+- [Warning signs a host is about to disappear](https://rackfjell.com/blog/warning-signs-a-host-is-about-to-disappear/)
+- [What offshore hosting legally can and cannot do](https://rackfjell.com/blog/what-offshore-hosting-legally-can-and-cannot-do/)
+
 ### Links
 
 - PyPI: https://pypi.org/project/vps-check-mcp/
